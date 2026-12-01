@@ -3,6 +3,12 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-01 — DB value sync (drift corrected)
+
+- #8 `ticket`: Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… → Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… (DB checked 2026-11-30)
+- #32 `ticket`: Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… → Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… (DB checked 2026-11-30)
+- Direction: DB `verified_facts` re-checked later than the repo row; DB is authoritative. Figures were silently stale here until now.
+
 ## 2026-11-30 — DB value sync (drift corrected)
 
 - #8 `ticket`: Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… → Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… (DB checked 2026-11-25 06:30:00)
