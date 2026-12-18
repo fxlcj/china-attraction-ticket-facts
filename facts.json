@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station",
   "homepage": "https://jiunotes.top/en/",
   "version": "1.0",
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Scenic-Area Ticket Prices & Booking Rules\", checked 2026-11-14, https://jiunotes.top/en/",
   "note": "Every figure carries its official source URL and the date it was re-checked. Copy the check date with the number.",
-  "count": 34,
+  "count": 35,
   "facts": [
     {
       "id": 1,
@@ -556,6 +556,23 @@
       "recheck_by": "2027-05-13",
       "added_from": "db-backfill",
       "db_fact_id": 132
+    },
+    {
+      "id": 36,
+      "topic": "ticket",
+      "claim_en": "The panda base caps daily visitors at 80,000 and requires online real-name reservation, bookable up to 14 days ahead. Visitors aged 60+ and children under 6 or under 1.3 m do not need to book. Unused tickets can be refunded through the original channel within 30 days.",
+      "claim_zh": "成都大熊猫基地日限 80,000 人，须线上实名预约，可提前 14 天预订；60 周岁及以上、6 周岁或 1.3 米以下儿童免预约。未使用门票可在参观日 17:00 起 30 天内通过原渠道退票。",
+      "value": "80,000",
+      "unit": "daily cap",
+      "figure": "80,000 daily cap",
+      "source": {
+        "name": "Chengdu Research Base of Giant Panda Breeding",
+        "url": "https://m.panda.org.cn/en/service/ticket/"
+      },
+      "checked_on": "2026-12-17",
+      "recheck_by": "2027-06-17",
+      "added_from": "db-backfill",
+      "db_fact_id": 97
     }
   ]
 }

@@ -3,6 +3,18 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-18 — DB backfill
+
+- 1 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.
+
+
+## 2026-12-18 — DB value sync (drift corrected)
+
+- #5 `ticket`: The panda base caps daily visitors at 85,000 and requires online real-… → The panda base caps daily visitors at 80,000 and requires online real-… (DB checked 2026-12-17)
+- #32 `ticket`: Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… → Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… (DB checked 2026-12-01 13:45:00)
+- #34 `ticket`: Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… → Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… (DB checked 2026-12-01 13:45:00)
+- Direction: DB `verified_facts` re-checked later than the repo row; DB is authoritative. Figures were silently stale here until now.
+
 ## 2026-12-10 — DB value sync (drift corrected)
 
 - #32 `ticket`: Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… → Huangshan charges CNY 190 full fare (CNY 95 half fare) in regular seas… (DB checked 2026-12-01 13:45:00)
